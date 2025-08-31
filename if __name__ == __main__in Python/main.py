@@ -6,6 +6,8 @@
 
 import marks_utils
 
+import utils.transport
+import utils.session
 marks = [85, 75, 95, 80]
 
 print("Student Report:")
